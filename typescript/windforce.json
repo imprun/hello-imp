@@ -1,0 +1,11 @@
+{
+  "app": "hello_ts",
+  "entrypoint": "main.ts",
+  "timeout": 30,
+  "actions": {
+    "echo": {
+      "inputSchema": "schemas/echo.input.json",
+      "outputSchema": "schemas/echo.output.json"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "app": "hello_go",
+  "entrypoint": "main.go",
+  "scriptLang": "go",
+  "timeout": 60,
+  "actions": {
+    "echo": {
+      "inputSchema": "schemas/echo.input.json",
+      "outputSchema": "schemas/echo.output.json"
+    }
+  }
+}
